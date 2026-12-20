@@ -1,10 +1,9 @@
 __pycache__/
-  *.pyc
-  *.pyo
-  .env
-  *.db
-  .git
-  .vscode
-  report/
-  *.pdf
-  
+*.pyc
+*.pyo
+.env
+*.db
+.git
+.vscode
+report/
+*.pdf
